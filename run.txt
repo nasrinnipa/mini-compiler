@@ -1,0 +1,1 @@
+g++ main.cpp lexer.cpp symbol_table.cpp icg.cpp machine_code.cpp -o main.exe
